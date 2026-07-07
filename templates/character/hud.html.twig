@@ -1,0 +1,56 @@
+
+{% if app.user %}
+    <div class="character-hud">
+        <div class="row">
+            <div class="col-12">
+                <div class="row">
+                    <div class="col-6">
+                        <div class="avatar">
+                            <img src="{{ asset('template/character/avatar.png') }}" alt="Avatar">
+                        </div>
+                    </div>
+                    <div class="col-6">
+                        <div class="hud-info">
+                            <div class="character-name">
+                                {{ character.name }} ( {{ character.stats.level }} )
+                            </div>
+                            <div class="mana">
+                                <div class="hud-bar">
+                                    <div class="hud-bar-fill" style="width: {{ character.stats.mana_progress }}%">
+                                        {{ character.stats.mana }}
+                                    </div>
+                                </div>
+
+                            </div>
+                            <div class="health">
+
+                                <div class="hud-bar">
+                                    <div class="hud-bar-fill" style="width: {{ character.stats.health_progress }}%">
+                                        {{ character.stats.health }}
+                                    </div>
+                                </div>
+
+                            </div>
+
+                            <div class="actionpoints">
+                                <div class="hud-bar">
+                                    <div class="hud-bar-fill" style="width: {{ character.stats.actionpoints_progress }}%">
+                                        {{ character.stats.actionpoints }}
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="experience">
+                                Experience: {{ character.stats.experience }}
+                            </div>
+                            <div class="money">
+                                Gold: {{ character.money }}
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+
+            </div>
+        </div>
+    </div>
+{% endif %}

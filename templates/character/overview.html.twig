@@ -1,0 +1,157 @@
+{% extends "base.html.twig" %}
+
+{% block base_content %}
+
+    <div class="row">
+        <div class="col-3">
+
+
+            <div class="row">
+                <div class="col-12">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th colspan="2">Charakter</th>
+                            </tr>
+                        </thead>
+                        <tr>
+                            <td>Name</td>
+                            <td>{{ character.name }}</td>
+                        </tr>
+                        <tr>
+                            <td>Geschlecht</td>
+                            <td>{{ character.gender }}</td>
+                        </tr>
+                        <tr>
+                            <td>Rasse</td>
+                            <td>{{ character.race }}</td>
+                        </tr>
+                        <tr>
+                            <td>Geld</td>
+                            <td>{{ character.money }}</td>
+                        </tr>
+                    </table>
+
+
+                </div>
+            </div>
+
+            <div class="row">
+                <div class="col-12">
+                    fortschritte
+                </div>
+            </div>
+
+        </div>
+        <div class="col-9">
+            <div class="row">
+                <div class="col-3">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th colspan="2">Attribute</th>
+                            </tr>
+                        </thead>
+                        <tr>
+                            <td>Stärke</td>
+                            <td>{{ character.stats.strength }}</td>
+                        </tr>
+                        <tr>
+                            <td>Geschick</td>
+                            <td>{{ character.stats.dexterity }}</td>
+                        </tr>
+                        <tr>
+                            <td>Konstitution</td>
+                            <td>{{ character.stats.constitution }}</td>
+                        </tr>
+                        <tr>
+                            <td>Intelligenz</td>
+                            <td>{{ character.stats.intelligence }}</td>
+                        </tr>
+                        <tr>
+                            <td>Weisheit</td>
+                            <td>{{ character.stats.wisdom }}</td>
+                        </tr>
+                        <tr>
+                            <td>Charisma</td>
+                            <td>{{ character.stats.charisma }}</td>
+                        </tr>
+                    </table>
+                </div>
+
+                <div class="col-3">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th colspan="2">Resistenzen</th>
+                            </tr>
+                        </thead>
+                        <tr>
+                            <td>Hieb</td>
+                            <td>{{ character.stats.slash }}</td>
+                        </tr>
+                        <tr>
+                            <td>Schlag</td>
+                            <td>{{ character.stats.blunt }}</td>
+                        </tr>
+                        <tr>
+                            <td>Stich</td>
+                            <td>{{ character.stats.pierce }}</td>
+                        </tr>
+                        <tr>
+                            <td>Feuer</td>
+                            <td>{{ character.stats.fire }}</td>
+                        </tr>
+                        <tr>
+                            <td>Frost</td>
+                            <td>{{ character.stats.frost }}</td>
+                        </tr>
+                        <tr>
+                            <td>Blitz</td>
+                            <td>{{ character.stats.lightning }}</td>
+                        </tr>
+                        <tr>
+                            <td>Gift</td>
+                            <td>{{ character.stats.poison }}</td>
+                        </tr>
+                    </table>
+                </div>
+
+                <div class="col-3">
+                    Fraktion
+                    Ruf
+
+                </div>
+                <div class="col-3">
+                    Gilde:
+                        Gildenname
+                        Gildenrang
+                </div>
+            </div>
+            <div class="row">
+                <div class="col-3">
+                   Geschichte:
+                    Kapitel
+                    Quest
+                </div>
+                <div class="col-3">
+
+                </div>
+                <div class="col-3">
+                    Beruf
+                    Berufserfahrung
+                </div>
+                <div class="col-3">
+                    Arena:
+                    Siege
+                    Niederlagen
+                    Unentschieden
+                    Verhältnis
+                    Platzierung
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+{% endblock %}

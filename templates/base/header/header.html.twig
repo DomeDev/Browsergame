@@ -1,0 +1,9 @@
+{% block base_header_inner %}
+
+    {% if app.user %}
+        {% include 'base/header/header-content.html.twig' %}
+    {% else %}
+        {% include 'base/header/header-content-small.html.twig' %}
+    {% endif %}
+
+{% endblock %}

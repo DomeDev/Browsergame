@@ -1,0 +1,27 @@
+.character-hud {
+  .hud-info {
+    .hud-bar {
+      width: 100%;
+      background: #d3d3d3
+    }
+
+    .mana {
+      .hud-bar-fill {
+        background: #4a90e2
+      }
+    }
+
+    .health {
+      .hud-bar-fill {
+        background: #ff0000
+      }
+    }
+
+    .actionpoints {
+      .hud-bar-fill {
+        background: #00ff00
+      }
+    }
+
+  }
+}

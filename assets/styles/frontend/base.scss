@@ -1,0 +1,27 @@
+$body-bg: #182128;
+$body-color: #CD9534;
+
+html,body {
+    height: 100%;
+    background-color: $body-bg;
+}
+
+header {
+    .character-hud {
+        border: 1px solid #000;
+    }
+}
+
+header .menu ul > li {
+    display: inline-block;
+    margin: 0 10px;
+}
+
+section.main {
+    height: 80%;
+}
+
+.navigation, .content {
+    border: 1px solid #000;
+}
+

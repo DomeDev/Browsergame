@@ -1,0 +1,35 @@
+{% block base_header_inner %}
+
+    <header>
+        <div class="row justify-content-center">
+            <div class="col-2">
+                {% include 'character/hud.html.twig' %}
+                {#                    <div class="logo"> #}
+                {#                        <a href="{{ path('index') }}"> #}
+                {#                            <img src="{{ asset('template/base/logo.png') }}" alt="logo"> #}
+                {#                        </a> #}
+                {#                    </div> #}
+                {#                    <div class="logo"> #}
+                {#                        <a href="{{ path('index') }}"> #}
+                {#                            <img src="{{ asset('template/base/logo.png') }}" alt="logo"> #}
+                {#                        </a> #}
+                {#                    </div> #}
+            </div>
+            <div class="col-10">
+                <div class="menu">
+                    <ul>
+                        <li><a href="{{ path('index') }}">Home</a></li>
+                        <li><a href="{{ path('account_logout') }}">Logout</a></li>
+                        <li><a href="{{ path('character') }}">CharacterService</a></li>
+                        {#                                <li><a href="{{ path('inventory') }}">Inventory</a></li> #}
+                        {#                                <li><a href="{{ path('shop') }}">Shop</a></li> #}
+                        {#                                <li><a href="{{ path('market') }}">Market</a></li> #}
+                        {#                                <li><a href="{{ path('forum') }}">Forum</a></li> #}
+                        {#                                <li><a href="{{ path('contact') }}">Contact</a></li> #}
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+    </header>
+{% endblock %}
